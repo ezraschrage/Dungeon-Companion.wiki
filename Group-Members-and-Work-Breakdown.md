@@ -64,12 +64,12 @@ Rory Evenson-Phair - Giant Seahorse (backend)
 
 ## Day 5 
 
-* Ezra
+* Bug fix - Ezra
 
-* Michael
+* Bug fix - Michael
 
-* Tika
+* Bug fix -Tika
 
-* Rory
+* Bug fix - Rory
 
 
