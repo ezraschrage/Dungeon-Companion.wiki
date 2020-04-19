@@ -6,7 +6,7 @@ Michael Norton - Dwarf Warrior (flex)
 
 Tika Tsiklauri - Human Ranger (frontend)
 
-Rory Evenson-Phair - Giant Seahorse (backend)
+Rory Evenson-Phair - Giant Seahorse Bard (backend)
 
 
 ***
