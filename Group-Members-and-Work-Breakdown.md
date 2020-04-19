@@ -38,11 +38,11 @@ Rory Evenson-Phair - Giant Seahorse (backend)
 
 ## Day 3 
 
-* lead us to glory - Ezra 
+* Set up the connection of front-end and back-end - Ezra 
 
 * Finish character creation page - Michael
 
-* Start Game interface Tika
+* Start Battle assistant interface - Tika
 
 * Creation of Game Model - Rory
 
@@ -51,25 +51,25 @@ Rory Evenson-Phair - Giant Seahorse (backend)
 
 ## Day 4 
 
-* Fix things - Ezra
+* End to End testing - Ezra
 
-* Assist on any member falling behind - Michael
+* Most likely helping on front end but also assisting any one else falling behind - Michael
 
-* Clean up UI and UX of site - Tika
+* Focus on CSS to clean up styling - Tika
 
-* Manage the backend- Rory
+* Further integration of monster into game model - Rory
 
 
 ***
 
 ## Day 5 
 
-* Bug fix - Ezra
+* Production Readme - Ezra
 
-* Bug fix - Michael
+* Bug fix / CSS improvements - Michael
 
-* Bug fix -Tika
+* Bug fix / small UX improvements -Tika
 
-* Bug fix - Rory
+* Bug fix / data management- Rory
 
 
