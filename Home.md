@@ -1,1 +1,1 @@
-Welcome to the Beyond-Campaign-Manager wiki!
+Welcome to the Dungeon Companion wiki!
