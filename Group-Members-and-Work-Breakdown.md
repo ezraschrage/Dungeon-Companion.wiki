@@ -1,12 +1,12 @@
 # Group Members and Work Breakdown page
 
-Ezra Schrage - Half-Elf Wizard (team-lead)
+Ezra Schrage - Half-Elf Wizard (Team-lead)
 
-Michael Norton - Dwarf Warrior (flex)
+Michael Norton - Dwarf Warrior (Flex)
 
-Tika Tsiklauri - Human Ranger (frontend)
+Tika Tsiklauri - Human Ranger (Frontend)
 
-Rory Evenson-Phair - Giant Seahorse Bard (backend)
+Rory Evenson-Phair - Giant Seahorse Bard (Backend)
 
 
 ***
