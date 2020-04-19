@@ -1,38 +1,38 @@
 # Group Members and Work Breakdown page
 
-Ezra Schrage - Mage -E 
+Ezra Schrage - Half-Elf Mage (team-lead)
 
-Michael Norton - Warrior - M 
+Michael Norton - Dwarf Warrior (flex)
 
-Tiki Tsiklauri - Rogue - T
+Tika Tsiklauri - Human Rogue (frontend)
 
-Rory Evenson-Phair - Giant Seahorse - R
+Rory Evenson-Phair - Giant Seahorse (backend)
 
 
 ***
 
 ## Day 1 
 
-E-
+* Ezra
 
-M-
+* Michael
 
-T-
+* Tika
 
-R-
+* Rory
 
 
 ***
 
 ## Day 2
 
-E-
+* Ezra
 
-M-
+* Michael
 
-T-
+* Tika
 
-R-
+* Rory
 
 
 ***
@@ -40,38 +40,38 @@ R-
 
 ## Day 3 
 
-E-
+* Ezra
 
-M-
+* Michael
 
-T-
+* Tika
 
-R-
+* Rory
 
 ***
 
 
 ## Day 4 
 
-E-
+* Ezra
 
-M-
+* Michael
 
-T-
+* Tika
 
-R-
+* Rory
 
 
 ***
 
 ## Day 5 
 
-E-
+* Ezra
 
-M-
+* Michael
 
-T-
+* Tika
 
-R-
+* Rory
 
 
