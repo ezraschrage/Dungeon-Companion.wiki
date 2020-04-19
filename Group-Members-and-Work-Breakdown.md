@@ -13,53 +13,51 @@ Rory Evenson-Phair - Giant Seahorse (backend)
 
 ## Day 1 
 
-* Ezra
+* Structure state and exchange between back end and front end - Ezra
 
-* Michael
+* Create Front end Auth - Michael
 
-* Tika
+* Design Splash, Auth page - Tika
 
-* Rory
+* Create User Auth - Rory
 
 
 ***
 
 ## Day 2
 
-* Ezra
+* Integrating dnd monster api - Ezra
 
-* Michael
+* Start on character creation page - Michael
 
-* Tika
+* Creation of users profile page - Tika
 
-* Rory
-
+* Back end of character models - Rory
 
 ***
 
-
 ## Day 3 
 
-* Ezra
+* lead us to glory - Ezra 
 
-* Michael
+* Finish character creation page - Michael
 
-* Tika
+* Start Game interface Tika
 
-* Rory
+* Creation of Game Model - Rory
 
 ***
 
 
 ## Day 4 
 
-* Ezra
+* Fix things - Ezra
 
-* Michael
+* Assist on any member falling behind - Michael
 
-* Tika
+* Clean up UI and UX of site - Tika
 
-* Rory
+* Manage the backend- Rory
 
 
 ***
