@@ -1,6 +1,6 @@
 # Group Members and Work Breakdown page
 
-Ezra Schrage - Half-Elf Wizard (Team-lead)
+Ezra Schrage - Half-Elf Monk (Team-lead)
 
 Michael Norton - Dwarf Warrior (Flex)
 
@@ -26,7 +26,7 @@ Rory Evenson-Phair - Giant Seahorse Bard (Backend)
 
 ## Day 2
 
-* Integrating dnd monster api - Ezra
+* Integrating D&D 5th rules API - Ezra
 
 * Start on character creation page - Michael
 
